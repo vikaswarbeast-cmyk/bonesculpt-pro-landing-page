@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoneSculpt PRO guide · Vikas Thakur</title><meta name="description" content="Brush a pose onto an existing chain of bones.">
+<link rel="stylesheet" href="./guides.css"></head><body id="start">
+<header><a href="./"><b>VT</b> Vikas Thakur</a><a href="./">Blender animation guides</a></header>
+<main><div class="eyebrow">Blender 5.0+ for the builds shown</div><h1>BoneSculpt PRO</h1><p class="lead">Brush a pose onto an existing chain of bones.</p><section class="demo"><div><div class="eyebrow">First exercise</div><h2>Shape the arc of a tail</h2><p>Select only the tail controls in Pose Mode. Start with a broad, low-strength Grab stroke through the middle. Reduce the radius to adjust the tip. Check the silhouette from the side and the front before keying the result.</p></div><img src="../media/bonesculpt-stroke-guide.webp" alt="Grab brush shaping a selected chain"></section><div class="layout"><nav><strong>In this guide</strong><a href="#part-0">Why brush posing can be easier</a><a href="#part-1">Installation and first pose</a><a href="#part-2">Pick the brush for the job</a><a href="#part-3">Protect the parts of the pose you want to keep</a><a href="#part-4">Use BoneSculpt PRO in animation</a><a href="#part-5">Shortcuts and viewport feedback</a><a href="#part-6">Onion skin: key important edits first</a><a href="#part-7">Troubleshooting and support</a><a class="product" href="https://superhivemarket.com/products/bonesculptpro">View on Superhive ↗</a></nav><article><p>BoneSculpt PRO by Vikas Thakur gives character animators a brush-based way to pose bone chains directly in Blender’s 3D Viewport. Drag across neighboring bones to shape a pose instead of transforming every control separately. BoneSculpt PRO is useful for fingers, hair, tails, feathers, creature appendages, and other controllable chains. You choose the silhouette and performance; the brushes help carry out the posing adjustments.</p><h2 id="part-0">Why brush posing can be easier</h2><p>Radius, strength, and falloff let a single stroke coordinate several neighboring controls. Grab can bend a strand, Curl can shape a finger chain, Twist can turn a group, and Smooth can relax uneven bends. This makes repeated local adjustments more direct when many bones need a related change. Constraints, locks, skin weights, and the rig’s design still affect the result, so start with a small test.</p><h2 id="part-1">Installation and first pose</h2><ol>
+<li>Download the correct BoneSculpt PRO ZIP from Superhive. Disable an older installation or another BoneSculpt edition before enabling this package.</li>
+<li>Install the intact ZIP through Blender Preferences and enable BoneSculpt PRO. The PRO 0.13.1 guide specifies Blender 5.0 or newer; follow the requirements of the exact package you download.</li>
+<li>Select an armature, enter Pose Mode, and select the controls you want to pose.</li>
+<li>Open the 3D Viewport sidebar with N, choose BoneSculpt PRO, and click Start Sculpting.</li>
+<li>Choose Grab with modest strength and drag with the left mouse button. Press Esc or Enter to finish.</li>
+</ol><h2 id="part-2">Pick the brush for the job</h2><ul>
+<li>
+<strong>Grab:</strong> bend or move bones by dragging.</li>
+<li>
+<strong>Curl:</strong> curl a chain with left/right movement.</li>
+<li>
+<strong>Twist:</strong> twist bones along their length.</li>
+<li>
+<strong>Inflate:</strong> spread bones apart; Ctrl reverses the effect.</li>
+<li>
+<strong>Stretch:</strong> stretch along a bone or bend it with a sideways drag.</li>
+<li>
+<strong>Smooth:</strong> relax kinks in a chain.</li>
+<li>
+<strong>Reset:</strong> ease enabled channels toward the rest pose.</li>
+<li>
+<strong>Noise:</strong> introduce controlled variation.</li>
+<li>
+<strong>Tween:</strong> blend toward neighboring poses with Earlier/Next.</li>
+<li>
+<strong>IK:</strong> drag a point on a chain while its end pins constrain the solve.</li>
+</ul><p>These are PRO tools. The separate standard BoneSculpt edition has fewer brushes and features; compare the edition descriptions before choosing a download.</p><h2 id="part-3">Protect the parts of the pose you want to keep</h2><p>Use Selected bones or All visible to choose the scope of a stroke. Radius controls reach, Strength controls the amount of change, and Falloff softens the edge. Under Transform, enable only the Location, Rotation, and Scale channels you need and choose the relevant bone-local axes. Masks protect bones, and mirror options coordinate suitable left/right controls. Test the rig’s naming and symmetry before relying on mirrored posing.</p><h2 id="part-4">Use BoneSculpt PRO in animation</h2><p>Block the main poses first, refine the silhouette with broad brush strokes, then work on fingers and secondary chains. Enable Blender Auto Keying when you want supported pose changes recorded on the current frame and check the resulting keys. Review the shot in motion rather than judging only a still pose. Undo and Redo can step through completed strokes; save a scene copy before a major posing pass.</p><h2 id="part-5">Shortcuts and viewport feedback</h2><p>The default PRO brush keys run from 1 through 9, with 0 for IK. Bracket keys adjust radius, X/Y/Z handle axis isolation, M masks, Shift+M unmasks, and O toggles onion skin. Customize keys in the add-on’s Shortcuts controls if your own keymap differs. PRO 0.13.1 can preview brush targets in green and hide unselected controls while dragging, helping reduce clutter around a dense rig.</p><h2 id="part-6">Onion skin: key important edits first</h2><p>Onion skin samples other frames to display mesh ghosts. That sampling can reset other unkeyed animated values, including object transforms, custom rig properties, and shape-key values, to their keyed state. Key important edits before enabling or refreshing ghosts and read the warning in the Onion Skin panel. Disabling automatic updates does not remove the limitation when you refresh manually.</p><h2 id="part-7">Troubleshooting and support</h2><p>If a brush does not affect the expected controls, check Pose Mode, selection, Affect, masks, channels, locks, and constraints. Leave sculpting with Esc or Enter before changing installations. Contact Vikas Thakur through the Superhive support link with the add-on version, Blender version, operating system, reproduction steps, and exact error. Remove private assets before sharing a small example scene.</p><p><a href="https://superhivemarket.com/products/bonesculptpro/faq">More questions on Superhive ↗</a></p></article></div></main><footer><a href="./">All guides</a><a href="#start">Back to top ↑</a></footer></body></html>

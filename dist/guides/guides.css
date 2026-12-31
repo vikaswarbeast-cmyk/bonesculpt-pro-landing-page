@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+html{color-scheme:dark;scroll-padding-top:24px}
+body{margin:0;background:#101218;color:#f5f6fb;font:17px/1.65 "Segoe UI",Arial,sans-serif}
+header,main,footer{max-width:1160px;margin:auto;padding:0 32px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px;font-weight:650;font-size:15px;flex-wrap:wrap}
+header{border-bottom:1px solid #323742;margin-bottom:56px}
+header b{background:#ff773f;display:inline-block;color:#11131a;padding:5px 8px;margin-right:8px;font-weight:900;letter-spacing:-.04em}
+header a:first-child{color:white}
+footer{margin-top:50px;border-top:1px solid #323742}
+a{color:#8ee3de;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+h1,h2{font-weight:780;letter-spacing:-.04em;line-height:1.1;margin:12px 0}
+h1{font-size:clamp(40px,6vw,78px)}
+h2{font-size:clamp(25px,3vw,34px)}
+.eyebrow{color:#ff9a6e;font-weight:700;font-size:13px;letter-spacing:.085em;text-transform:uppercase}
+p,li{color:#ccd2dd}
+.lead{font-size:21px;max-width:735px;margin:14px 0 32px}
+.cards,.demo,.layout{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card,.demo{background:#1d222d;border:1px solid #323a4b;border-radius:14px;overflow:hidden;color:white}
+.card:hover{border-color:#ff9a6e;text-decoration:none}
+.card>div,.demo>div{padding:26px}
+.card img,.demo img{width:100%;display:block;background:#161a20;object-fit:contain;aspect-ratio:2/1}
+.card p,.demo p{margin:8px 0 0}
+.demo{align-items:center;margin:32px 0 48px}
+.demo img{aspect-ratio:auto;max-height:350px}
+.layout{grid-template-columns:minmax(220px,27%) 1fr;gap:6%}
+nav{position:sticky;top:24px;align-self:start;display:grid;gap:12px;font-size:15px;line-height:1.4}
+nav a{color:#c0c9da}
+.product{color:#8ee3de;border-top:1px solid #323a4b;padding-top:16px}
+article{max-width:740px}
+article h2{margin:40px 0 14px}
+article>p:first-child{margin-top:0}
+article li{margin-bottom:10px;padding-left:6px}
+li::marker{color:#ff9a6e;font-weight:700}
+@media(max-width:760px){header,main,footer{padding-inline:18px}header{font-size:13px;margin-bottom:30px;gap:10px}.cards,.demo,.layout{grid-template-columns:1fr;gap:16px}.demo>div,.card>div{padding:18px}.demo{margin-bottom:26px}nav{position:static;padding-bottom:18px;border-bottom:1px solid #323a4b}.lead{font-size:18px}}
