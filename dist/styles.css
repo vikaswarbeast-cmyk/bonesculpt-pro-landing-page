@@ -256,9 +256,3 @@ kbd { border: 1px solid var(--line); padding: 1px 5px; }
   .scene-panel, .hero-grid, .closing, .help { break-inside: avoid; }
   .hero-meta, .eyebrow, .site-footer { color: #303030; }
 }
-
-/* Keep the regular price visible beside the End of Year offer. */
-.price-amount { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 7px; }
-.price-amount del { font-size: 24px; font-weight: 500; line-height: 1.1; letter-spacing: -.02em; opacity: .72; text-decoration-thickness: 2px; }
-.hero-price > span b { font-size: 14px; letter-spacing: .035em; }
-.edition-prices p > .price-amount { color: inherit; }
